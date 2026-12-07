@@ -16,19 +16,6 @@ conda activate SFNET
 pip install ./pytorch-gradual-warmup-lr  # GradualWarmupScheduler used by train.py
 ```
 
-## Datasets
-
-| Dataset | Source |
-|---|---|
-| RainCityscapes | [xw-hu/DAF-Net](https://github.com/xw-hu/DAF-Net) (obtain images via Cityscapes) |
-| Rain13K | [swz30/MPRNet](https://github.com/swz30/MPRNet) |
-| StateHaze1K | [figshare 10.6084/m9.figshare.29581505](https://doi.org/10.6084/m9.figshare.29581505) |
-| RESIDE-6K | [HUSTSYJ/DA_dahazing](https://github.com/HUSTSYJ/DA_dahazing) |
-| RainCityscapes++ | [ICASSP 2022 paper](https://doi.org/10.1109/ICASSP43922.2022.9746588) (from original providers) |
-| Rain-Haze Synscapes | [EAAI 2025 paper](https://doi.org/10.1016/j.engappai.2025.110490) (from original providers) |
-
-Each joint/dehazing task directory contains paired `TRAIN.txt` / `TEST.txt` lists (two columns: input path + ground-truth path). Rain13K follows the official `train/<subset>/input|target` layout.
-
 ## Training
 
 Joint rain–haze benchmarks (Table 1 of the paper; RC/RC++ 300 epochs, Synscapes 500 epochs, batch 8):
