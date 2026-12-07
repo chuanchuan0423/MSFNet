@@ -64,20 +64,3 @@ StateHaze1K per-severity evaluation (thin / moderate / thick):
 ```bash
 python scripts/state_test_grouped.py   # MSFNet-specific; see script header for arguments
 ```
-
-## Pre-trained Models
-
-Pre-trained weights for reproducing the results in the paper will be made publicly available upon acceptance.
-
-## Citation
-
-If you find this code useful, please cite:
-
-```bibtex
-@article{msfnet2026,
-  title={MSFNet: Multi-scale Frequency-aware Network for Joint Rain Removal and Dehazing},
-  author={TODO},
-  journal={Signal Processing},
-  year={2026}
-}
-```
